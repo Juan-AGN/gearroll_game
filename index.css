@@ -22,35 +22,6 @@ body {
 
 }
 
-.score {
-    position: fixed;
-    left: 1vw;
-    top: 1vw;
-    text-align: center;
-    transition: 1s;
-    width: 15vw;
-    height: 15vw;
-    left: 1vw;
-    color: #c2c2c2;
-}
-
-
-.score p {
-    text-decoration: underline;
-    font-size: 5vw;
-    top: 1vw;
-    margin: none;
-    padding: none;
-    height: 0;
-}
-
-.score div {
-    text-align: center;
-    color: #6c6c6c;
-    font-size: 5vw;
-    transition: 1s;
-}
-
 .innerbox {
     /*background-color: rgb(176, 176, 176);
     border: 0.5vw grey solid;*/
@@ -84,16 +55,6 @@ body {
 #b4 {
     grid-column: 3;
     grid-row: 2;
-    background-image: url("https://pngimg.com/d/gear_PNG12.png");
-    filter: saturate(0) invert(0%) sepia(200%);
-}
-
-#b4s {
-    grid-column: 3;
-    grid-row: 2;
-    background-image: url("https://pngimg.com/d/gear_PNG12.png");
-    filter: saturate(500) invert(100%) opacity(0);
-    z-index: 5;
 }
 
 #b5 {
@@ -104,7 +65,7 @@ body {
     border: 0.1vw rgb(176, 176, 176) solid;*/
     background-image: url("https://pngimg.com/d/gear_PNG12.png");
     font-size: 30px;
-    transform: rotate(3deg);
+    transform: rotate(4deg);
 }
 
 @media screen and (min-width: 100vh) {
@@ -115,7 +76,6 @@ body {
         grid-template-columns: repeat(3, 28vh);
         grid-template-rows: repeat(3, 28vh);
     }
-
     .innerbox {
         /*background-color: rgb(176, 176, 176);
         border: 0.5vh grey solid;*/
@@ -123,26 +83,4 @@ body {
         height: 30vh;
     }
 
-    .score {
-        left: 1vh;
-        transition: 0.5s;
-        width: 15vh;
-        height: 15vh;
-        top: 1vh;
-        color: #c2c2c2;
-    }
-
-    .score p {
-        text-decoration: underline;
-        font-size: 5vh;
-        margin: none;
-        padding: none;
-        height: 0vh;
-    }
-
-    .score div {
-        text-align: center;
-        color: #6c6c6c;
-        font-size: 5vh;
-    }
 }
