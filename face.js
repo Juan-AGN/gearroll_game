@@ -1,16 +1,11 @@
-let rotation = 10;
+let rotation = 90;
 let base_fontsize = 30;
 let fontsize = 200;
 let id = 0;
-let html6;
-
-
-let strength = 30;
-let cooldown = 1;
 
 function fsize(n, tid)
 {
-    let html6 = document.getElementById("b5");
+    let html6 = document.getElementById("b5");console.log(`${n}px`);
 
     if (n - 50 > base_fontsize && id == tid)
     {
@@ -27,18 +22,8 @@ function fsize(n, tid)
     }
 }
 
-function rotate(i)
+function rotate()
 {
-    console.log(i, id)
-    if (i == 1 && id == 1)
-    {
-        id = 0;
-        return ;
-    }
-    if (i == 1 && id == 0)
-        id = 1;
-    if (i == 0 && id == 0)
-        return ;
     let html1 = document.getElementById("box");
     let html2 = document.getElementById("b1");
     let html3 = document.getElementById("b2");
@@ -46,21 +31,25 @@ function rotate(i)
     let html5 = document.getElementById("b4");
     let html6 = document.getElementById("b5");
 
+    id ++;
     html1.style.transform  = `rotate(${rotation}deg)`;
-    html2.style.transform  = `rotate(${rotation}deg)`;
-    html3.style.transform  = `rotate(${rotation}deg)`;
-    html4.style.transform  = `rotate(${rotation}deg)`;
-    html5.style.transform  = `rotate(${rotation}deg)`;
-    html6.style.transform  = `rotate(-${rotation - 3}deg)`;
-    rotation += strength;
-        setTimeout(function() {
-            rotate(0);
-        }, cooldown);
-}
-
-window.onload = function() {
-    html6 = document.getElementById("b5");
-
-    html6.addEventListener('click', function() { rotate(1) });
+    html2.style.transform  = `rotate(-${rotation}deg)`;
+    html3.style.transform  = `rotate(-${rotation}deg)`;
+    html4.style.transform  = `rotate(-${rotation}deg)`;
+    html5.style.transform  = `rotate(-${rotation}deg)`;
+    html6.style.transition = '0s';
+    html6.style.backgroundColor = 'rgba(100, 100, 100, 1)';
+    html6.style.border = '0.1vw rgba(176, 176, 176, 0) solid';
+    html6.offsetHeight;
+    html6.style.transition = '2s';
+    html6.style.backgroundColor = 'grey';
+    html6.style.border = '0.1vw rgb(176, 176, 176) solid';
+    html6.style.transform  = `rotate(-${rotation}deg)`;
+    html6.style.fontSize = `${fontsize}px`;
+    html6.offsetHeight;
+    setTimeout(function() {
+        fsize(fontsize, id);
+    }, 500);
+    rotation += 90;
 }
 

@@ -9,32 +9,29 @@ body {
 }
 
 #box {
-    background-color: black;
-    width: 87vw;
-    height: 87vw;
+    background-color: rgb(41, 41, 41);
+    width: 91vw;
+    height: 91vw;
     margin-top: 5vw;
     margin: auto;
     border-radius: 400px;
+    border: 1vw grey solid;
     display: grid;
-    grid-template-columns: repeat(3, 29vw);
-    grid-template-rows: repeat(3, 29vw);
+    grid-template-columns: repeat(3, 30vw);
+    grid-template-rows: repeat(3, 30vw);
     transition-duration: 2s;
-
 }
 
 .innerbox {
-    /*background-color: rgb(176, 176, 176);
-    border: 0.5vw grey solid;*/
+    background-color: rgb(176, 176, 176);
     width: 30vw;
     height: 30vw;
     border-radius: 400px;
+    border: 0.5vw grey solid;
     text-align: center;
     align-content: center;
     transition-duration: 2s;
     font-size: 100px;
-    background-image: url("https://pngimg.com/d/gear_PNG12.png");
-    background-repeat:no-repeat;
-    background-size: cover;
 }
 
 #b1 {
@@ -61,26 +58,29 @@ body {
     grid-column: 2;
     grid-row: 2;
     border-radius: 40px;
-    /*background-color: grey;
-    border: 0.1vw rgb(176, 176, 176) solid;*/
-    background-image: url("https://pngimg.com/d/gear_PNG12.png");
+    background-color: grey;
+    border: 0.1vw rgb(176, 176, 176) solid;
     font-size: 30px;
-    transform: rotate(4deg);
 }
 
 @media screen and (min-width: 100vh) {
     #box {
-        width: 87vh;
-        height: 87vh;
+        width: 90vh;
+        height: 90vh;
         margin-top: 5vh;
-        grid-template-columns: repeat(3, 28vh);
-        grid-template-rows: repeat(3, 28vh);
+        grid-template-columns: repeat(3, 30vh);
+        grid-template-rows: repeat(3, 30vh);
+        border: 1vh grey solid;
     }
     .innerbox {
-        /*background-color: rgb(176, 176, 176);
-        border: 0.5vh grey solid;*/
+        background-color: rgb(176, 176, 176);
         width: 30vh;
         height: 30vh;
+        border-radius: 400px;
+        border: 0.5vh grey solid;
+        text-align: center;
+        align-content: center;
+        transition-duration: 2s;
     }
 
 }
